@@ -31,22 +31,7 @@ def is_btech_relevant(text):
         "computer network", "tcp", "ip", "protocol", "software engineering",
         "dfd", "srs", "er diagram", "compiler", "memory", "paging",
         "machine learning", "artificial intelligence", "oops", "python",
-        "java", "c programming","Introduction: Operating system and
-functions
-Classification of Operating systems-
-Batch, Interactive, Time-sharing
-Classification of Operating systems-
-Time-sharing, Real-Time System
-Classification of Operating systems-
-Parallel Systems, Distributed Systems
-Classification of Operating systems-
-Multithreaded Systems
-Operating System Structure- Layered
-structure
-System Components
-Operating System services
-Reentrant Kernels
-Monolithic and Microkernel Systems"
+        "java", "c programming"
     ]
 
     text = text.lower()
